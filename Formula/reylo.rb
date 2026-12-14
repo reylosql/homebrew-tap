@@ -6,23 +6,23 @@ class Reylo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/reylosql/reylo/releases/download/v0.11.1/reylo-darwin-arm64.tar.gz"
-      sha256 "0df7eca58bf05626d3630c2380840398b96eab8643d4230ed557021b3392fecd"
+      url "https://github.com/reylosql/reylo/releases/download/v0.12.0/reylo-darwin-arm64.tar.gz"
+      sha256 "1b5b70db03df3c1d73ad33ae775876f277e7c940d88b3d81b2635c4744bc8877"
     end
     on_intel do
-      url "https://github.com/reylosql/reylo/releases/download/v0.11.1/reylo-darwin-x64.tar.gz"
-      sha256 "17280e1a36cadcc22b1d6aec35f306dea6eb4c625e65bba811274997aac4aff1"
+      url "https://github.com/reylosql/reylo/releases/download/v0.12.0/reylo-darwin-x64.tar.gz"
+      sha256 "61fc9e7623528bc6d09a6e339dcdc32bc319da18ced05c950a01a57ec31b180a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/reylosql/reylo/releases/download/v0.11.1/reylo-linux-arm64.tar.gz"
-      sha256 "f4727e70d7db72a7b030b37409c091921fde032723c9f4b4c85815d15b169e7c"
+      url "https://github.com/reylosql/reylo/releases/download/v0.12.0/reylo-linux-arm64.tar.gz"
+      sha256 "251013cf7cda8486d36d496e4e788b824048e06ee7d0a032d3827cec9910531d"
     end
     on_intel do
-      url "https://github.com/reylosql/reylo/releases/download/v0.11.1/reylo-linux-x64.tar.gz"
-      sha256 "2e653e35cd399323400e26fda0179d739af4495fabd3e3f79edb7516f4481249"
+      url "https://github.com/reylosql/reylo/releases/download/v0.12.0/reylo-linux-x64.tar.gz"
+      sha256 "8fce32c11af4936359ff0ed599e4f498a7d75d765b625ad5609a77c19e324110"
     end
   end
 
